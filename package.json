@@ -1,0 +1,17 @@
+{
+  "name": "vbench-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cosine vector scoring benchmark CLI",
+  "author": "Jakub Kaminski",
+  "license": "MIT",
+  "scripts": {
+    "bench": "node --experimental-strip-types src/bench.ts",
+    "check": "node --experimental-strip-types --check src/bench.ts && node --experimental-strip-types --check src/scoring.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
